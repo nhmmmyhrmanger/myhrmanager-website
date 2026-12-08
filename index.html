@@ -1,138 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MyHRManager — منصة إدارة الموارد البشرية</title>
-  <meta name="description" content="MyHRManager — نظام موارد بشرية سحابي متعدد الشركات، لإدارة الحضور والانصراف والإجازات والرواتب.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="MyHRManager — إدارة الموارد البشرية من هاتفك: الموظفون، الحضور والانصراف، الإجازات، الرواتب والتقارير.">
+  <title>MyHRManager | إدارة الموارد البشرية من هاتفك</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://myhrmanagerapp.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MyHRManager">
+  <meta property="og:title" content="MyHRManager | إدارة الموارد البشرية من هاتفك">
+  <meta property="og:description" content="الحضور والانصراف بالموقع والصورة، ملفات الموظفين، الإجازات، الرواتب والتقارير — لشركتك وفروعها من تطبيق واحد.">
+  <meta property="og:url" content="https://myhrmanagerapp.com/">
+  <meta property="og:image" content="https://myhrmanagerapp.com/assets/screen-1-clean.jpg">
+  <meta property="og:locale" content="ar_EG">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MyHRManager | إدارة الموارد البشرية من هاتفك">
+  <meta name="twitter:description" content="الحضور والانصراف بالموقع والصورة، ملفات الموظفين، الإجازات، الرواتب والتقارير.">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-
-  <!-- Header -->
+<body class="home-page">
   <header class="site-header">
-    <div class="container">
-      <a href="index.html" class="site-logo">
-        MyHR<span>Manager</span>
-      </a>
-      <nav class="site-nav">
-        <a href="index.html" class="active">الرئيسية</a>
-        <a href="privacy.html">الخصوصية</a>
-        <a href="terms.html">الشروط</a>
-        <a href="payment-policy.html">الدفع</a>
-        <a href="disclaimer.html">إخلاء المسؤولية</a>
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="MyHRManager Home"><span class="logo-mark">M</span><span>MyHR<span class="logo-light">Manager</span></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#features" data-ar="المميزات" data-en="Features">المميزات</a>
+        <a href="#how" data-ar="كيف يعمل" data-en="How it works">كيف يعمل</a>
+        <a href="#pricing" data-ar="الباقات" data-en="Pricing">الباقات</a>
+        <a href="#faq" data-ar="الأسئلة الشائعة" data-en="FAQ">الأسئلة الشائعة</a>
+        <a href="resources.html" data-ar="الموارد" data-en="Resources">الموارد</a>
+        <a href="#legal" data-ar="الوثائق" data-en="Legal">الوثائق</a>
       </nav>
+      <button class="lang-toggle" id="languageToggle" type="button" aria-label="Switch language">English</button>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container">
-      <h1>MyHRManager</h1>
-      <p>منصة سحابية متعددة الشركات لإدارة الموارد البشرية — الحضور، الإجازات، الرواتب، والتقارير.</p>
-    </div>
-  </section>
-
-  <!-- Main -->
-  <main class="main">
-    <div class="container">
-
-      <div class="lang-section">
-        <h2 style="margin-top: 0; border-right: none; padding-right: 0; text-align: center;">الوثائق القانونية</h2>
-        <p style="text-align: center; color: #718096; margin-bottom: 40px;">
-          جميع الوثائق المتعلقة بالاستخدام والخصوصية والدفع في مكان واحد.
-        </p>
-
-        <div class="cards">
-
-          <a href="privacy.html" class="card">
-            <h3>🔒 سياسة الخصوصية</h3>
-            <p>كيف نجمع بياناتك ونستخدمها ونحميها، وحقوقك المتعلقة بها.</p>
-            <span class="arrow">اقرأ المزيد ←</span>
-          </a>
-
-          <a href="terms.html" class="card">
-            <h3>📜 الشروط والأحكام</h3>
-            <p>شروط استخدام المنصة، الباقات، المسؤوليات، وحقوق الأطراف.</p>
-            <span class="arrow">اقرأ المزيد ←</span>
-          </a>
-
-          <a href="payment-policy.html" class="card">
-            <h3>💳 سياسة الدفع</h3>
-            <p>طريقة الفوترة، الفترة التجريبية، والتحويل التلقائي للباقة المجانية.</p>
-            <span class="arrow">اقرأ المزيد ←</span>
-          </a>
-
-          <a href="disclaimer.html" class="card">
-            <h3>⚠️ إخلاء المسؤولية</h3>
-            <p>حدود استخدام النظام، دقة البيانات، ومسؤوليات العميل.</p>
-            <span class="arrow">اقرأ المزيد ←</span>
-          </a>
-
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span><span data-ar="إدارة الموارد البشرية — من هاتفك" data-en="Human resources management — from your phone">إدارة الموارد البشرية — من هاتفك</span></div>
+          <h1 data-ar="حضور موظفينك ورواتبهم،<br><span>من غير دفتر ولا ملف إكسل.</span>" data-en="Attendance and payroll for your team, and payroll,<br><span>without the notebook or the spreadsheet.</span>">حضور موظفينك ورواتبهم،<br><span>من غير دفتر ولا ملف إكسل.</span></h1>
+          <p class="hero-description" data-ar="الموظف يسجّل حضوره من موبايله داخل نطاق الفرع وبصورته، وأنت تتابع الحضور والإجازات والسلف والرواتب من مكان واحد — لشركة واحدة أو فروع كتير." data-en="Employees check in from their phones inside the branch zone with a photo, and you follow attendance, leave, advances, and payroll in one place — for one company or many branches.">الموظف يسجّل حضوره من موبايله داخل نطاق الفرع وبصورته، وأنت تتابع الحضور والإجازات والسلف والرواتب من مكان واحد — لشركة واحدة أو فروع كتير.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#pricing" data-ar="شوف الباقات <span>←</span>" data-en="See plans <span>→</span>">اكتشف المميزات <span>←</span></a><a class="button button-quiet" href="#contact" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</a></div>
+          <div class="hero-note"><span class="note-icon">✓</span><span data-ar="الاشتراك والدفع من الموقع، والشغل اليومي من التطبيق" data-en="Subscribe and pay on the website; run the day from the app">الاشتراك والدفع من الموقع، والشغل اليومي من التطبيق</span></div>
+        </div>
+        <div class="hero-visual" aria-label="App screenshots">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="floating-chip chip-top"><span class="chip-symbol">↗</span><span><b data-ar="رؤية أوضح" data-en="Clearer view">رؤية أوضح</b><small data-ar="لعمليات فريقك" data-en="of team operations">لعمليات فريقك</small></span></div>
+          <div class="phone phone-back"><img src="assets/screen-6-clean.jpg" alt="شاشة التقارير في تطبيق MyHRManager" loading="lazy"></div>
+          <div class="phone phone-front"><img src="assets/screen-1-clean.jpg" alt="لوحة تحكم تطبيق MyHRManager" loading="eager"></div>
+          <div class="floating-chip chip-bottom"><span class="chip-check">✓</span><span><b data-ar="من مكان واحد" data-en="All in one place">من مكان واحد</b><small data-ar="بياناتك اليومية" data-en="Your daily information">بياناتك اليومية</small></span></div>
         </div>
       </div>
+      <div class="container trust-row"><span data-ar="مصمم لفرق العمل والشركات" data-en="Designed for teams and businesses">مصمم لفرق العمل والشركات</span><div class="trust-line"></div><span data-ar="عربي وإنجليزي" data-en="Arabic & English">عربي وإنجليزي</span><div class="trust-line"></div><span data-ar="تجربة تركز على الهاتف" data-en="Mobile-first experience">تجربة تركز على الهاتف</span></div>
+    </section>
 
-      <div class="lang-section en">
-        <h2 style="margin-top: 0;">Legal Documents</h2>
-        <p style="color: #718096; margin-bottom: 40px;">
-          All documents related to use, privacy, and billing in one place.
-        </p>
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker" data-ar="من يوم العمل إلى نهاية الشهر" data-en="From the workday to month-end">من يوم العمل إلى نهاية الشهر</span><h2 data-ar="أساسيات إدارة الفريق،<br><span>في مكان واحد.</span>" data-en="The essentials of team management,<br><span>in one place.</span>">أساسيات إدارة الفريق،<br><span>في مكان واحد.</span></h2><p data-ar="تابع العمليات اليومية ونظّم بيانات شركتك من خلال تجربة عملية على الهاتف." data-en="Follow everyday operations and organize company information through a practical mobile experience.">تابع العمليات اليومية ونظّم بيانات شركتك من خلال تجربة عملية على الهاتف.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-card-dark"><div class="feature-icon icon-blue">◷</div><span class="feature-number">01</span><h3 data-ar="الحضور والانصراف" data-en="Attendance & check-out">الحضور والانصراف</h3><p data-ar="تابع سجلات الحضور والانصراف، مع إمكانات التحقق بالموقع والصورة وفق إعدادات النظام." data-en="Review attendance records, with location and photo verification capabilities according to system settings.">تابع سجلات الحضور والانصراف، مع إمكانات التحقق بالموقع والصورة وفق إعدادات النظام.</p><div class="mini-timeline"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="feature-card"><div class="feature-icon icon-green">▤</div><span class="feature-number">02</span><h3 data-ar="ملفات الموظفين" data-en="Employee records">ملفات الموظفين</h3><p data-ar="اجمع بيانات الموظفين وأدوارهم وارتباطهم بالفروع في مساحة منظمة." data-en="Keep employee details, roles, and branch assignments organized.">اجمع بيانات الموظفين وأدوارهم وارتباطهم بالفروع في مساحة منظمة.</p><div class="avatar-stack"><span>م</span><span>س</span><span>ع</span><b>+</b></div></article>
+          <article class="feature-card"><div class="feature-icon icon-purple">▱</div><span class="feature-number">03</span><h3 data-ar="الإجازات والطلبات" data-en="Leave & requests">الإجازات والطلبات</h3><p data-ar="نظّم طلبات الإجازات والاستئذان والموافقات المرتبطة بها بحسب صلاحيات المستخدم." data-en="Organize leave and permission requests with approvals based on user permissions.">نظّم طلبات الإجازات والاستئذان والموافقات المرتبطة بها بحسب صلاحيات المستخدم.</p><div class="request-pill"><span></span><span data-ar="متابعة حالة الطلب" data-en="Track request status">متابعة حالة الطلب</span></div></article>
+          <article class="feature-card"><div class="feature-icon icon-amber">▥</div><span class="feature-number">04</span><h3 data-ar="الرواتب والسلف" data-en="Payroll & advances">الرواتب والسلف</h3><p data-ar="إدارة عناصر الرواتب والخصومات والسلف وفق إعدادات شركتك والميزات المتاحة في الباقة." data-en="Manage payroll components, deductions, and advances according to your company settings and plan.">إدارة عناصر الرواتب والخصومات والسلف وفق إعدادات شركتك والميزات المتاحة في الباقة.</p><div class="bar-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="feature-card"><div class="feature-icon icon-rose">⌖</div><span class="feature-number">05</span><h3 data-ar="الفروع ومواقع العمل" data-en="Branches & work locations">الفروع ومواقع العمل</h3><p data-ar="رتّب الفروع وإعدادات الموقع ونطاق السماح بحسب إعدادات شركتك." data-en="Organize branches, location settings, and allowed work zones according to your company setup.">رتّب الفروع وإعدادات الموقع ونطاق السماح بحسب إعدادات شركتك.</p><div class="map-lines"><span></span><span></span><b>⌖</b></div></article>
+          <article class="feature-card"><div class="feature-icon icon-cyan">▧</div><span class="feature-number">06</span><h3 data-ar="التقارير والمتابعة" data-en="Reports & oversight">التقارير والمتابعة</h3><p data-ar="راجع بيانات التشغيل والتقارير المتاحة لمساعدتك على متابعة العمل واتخاذ قرارات أوضح." data-en="Review available operational data and reports to support clearer decisions.">راجع بيانات التشغيل والتقارير المتاحة لمساعدتك على متابعة العمل واتخاذ قرارات أوضح.</p><div class="report-lines"><i></i><i></i><i></i></div></article>
+        </div>
+        <p class="feature-footnote" data-ar="قد يختلف توفر بعض المميزات بحسب الباقة وإصدار التطبيق والصلاحيات. تخضع المميزات قيد التطوير للتحقق قبل الإعلان عن توفرها." data-en="Feature availability may vary by plan, app version, and permissions. Features under development will be verified before being advertised as available.">قد يختلف توفر بعض المميزات بحسب الباقة وإصدار التطبيق والصلاحيات. تخضع المميزات قيد التطوير للتحقق قبل الإعلان عن توفرها.</p>
+      </div>
+    </section>
 
-        <div class="cards">
+    <section class="section showcase-section" id="how">
+      <div class="container showcase-grid"><div class="showcase-copy"><span class="section-kicker" data-ar="تجربة يومية أبسط" data-en="A simpler daily experience">تجربة يومية أبسط</span><h2 data-ar="خطوات واضحة.<br><span>متابعة أسهل.</span>" data-en="Clear steps.<br><span>Easier oversight.</span>">خطوات واضحة.<br><span>متابعة أسهل.</span></h2><p data-ar="ابدأ بإعداد بيانات الشركة والفروع، ثم أضف فريقك وحدد الصلاحيات المناسبة. بعد ذلك يمكنك متابعة العمليات المتاحة من واجهة التطبيق." data-en="Set up your company and branches, add your team, and assign appropriate permissions. Then follow the available operations from the app interface.">ابدأ بإعداد بيانات الشركة والفروع، ثم أضف فريقك وحدد الصلاحيات المناسبة. بعد ذلك يمكنك متابعة العمليات المتاحة من واجهة التطبيق.</p><div class="steps"><div class="step"><span>1</span><div><b data-ar="جهّز بيانات الشركة" data-en="Set up company details">جهّز بيانات الشركة</b><p data-ar="أدخل البيانات الأساسية وإعدادات العمل." data-en="Enter the basic information and work settings.">أدخل البيانات الأساسية وإعدادات العمل.</p></div></div><div class="step"><span>2</span><div><b data-ar="أضف فريقك" data-en="Add your team">أضف فريقك</b><p data-ar="أنشئ ملفات الموظفين وحدد الأدوار والصلاحيات." data-en="Create employee records and assign roles and permissions.">أنشئ ملفات الموظفين وحدد الأدوار والصلاحيات.</p></div></div><div class="step"><span>3</span><div><b data-ar="تابع العمليات" data-en="Follow operations">تابع العمليات</b><p data-ar="استخدم الشاشات المتاحة لمراجعة بيانات العمل اليومية." data-en="Use available screens to review daily work information.">استخدم الشاشات المتاحة لمراجعة بيانات العمل اليومية.</p></div></div></div></div><div class="showcase-phones"><div class="phone showcase-phone showcase-phone-one"><img src="assets/screen-4-clean.jpg" alt="شاشة من تطبيق MyHRManager" loading="lazy"></div><div class="phone showcase-phone showcase-phone-two"><img src="assets/screen-5-clean.jpg" alt="إعدادات النظام في تطبيق MyHRManager" loading="lazy"></div><div class="showcase-caption"><span>MyHRManager</span><small data-ar="لقطات من واجهة التطبيق" data-en="Screens from the app interface">لقطات من واجهة التطبيق</small></div></div></div>
+    </section>
 
-          <a href="privacy.html" class="card">
-            <h3>🔒 Privacy Policy</h3>
-            <p>How we collect, use, and protect your data, and your rights.</p>
-            <span class="arrow">Read more →</span>
-          </a>
+    
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker" data-ar="الباقات والأسعار" data-en="Plans & pricing">الباقات والأسعار</span>
+        <h2 data-ar="باقة على قد حجم شركتك،<br><span>وتكبر معاك.</span>" data-en="A plan sized to your company,<br><span>that grows with you.</span>">باقة على قد حجم شركتك،<br><span>وتكبر معاك.</span></h2>
+        <p data-ar="الأسعار وحدود كل باقة سيتم إعلانها هنا قريبًا، والدفع الإلكتروني من الموقع قيد التجهيز. للاشتراك أو الاستفسار تواصل معنا." data-en="Plan prices and limits will be announced here soon, and online payment on the website is being prepared. Contact us to subscribe or ask a question.">الأسعار وحدود كل باقة سيتم إعلانها هنا قريبًا، والدفع الإلكتروني من الموقع قيد التجهيز. للاشتراك أو الاستفسار تواصل معنا.</p></div>
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button type="button" class="billing-option is-active" data-billing-period="monthly" aria-pressed="true" data-ar="شهري" data-en="Monthly">شهري</button>
+          <button type="button" class="billing-option" data-billing-period="yearly" aria-pressed="false" data-ar="سنوي" data-en="Yearly">سنوي</button>
+        </div>
+        <p class="pricing-status" data-pricing-status aria-live="polite" hidden></p>
+        <div class="pricing-grid">
+          <article class="price-card"><h3 data-ar="الأساسية" data-en="Starter">الأساسية</h3><p class="price-for" data-ar="لشركة صغيرة بفرع واحد" data-en="For a small company with one branch">لشركة صغيرة بفرع واحد</p><p class="price-value"><span data-plan-price="starter">—</span> <span class="price-period" data-plan-period></span></p><p class="price-limits" data-plan-limits hidden></p><p class="price-note" data-ar="السعر يُعلن قريبًا — تواصل معنا" data-en="Price announced soon — contact us">السعر يُعلن قريبًا — تواصل معنا</p><ul data-plan-features><li data-ar="حضور وانصراف بالموقع والصورة" data-en="Attendance with location & photo">حضور وانصراف بالموقع والصورة</li><li data-ar="ملفات الموظفين والإجازات" data-en="Employee records & leave">ملفات الموظفين والإجازات</li><li data-ar="تقارير الحضور الأساسية" data-en="Core attendance reports">تقارير الحضور الأساسية</li></ul><button type="button" class="button button-quiet checkout-button is-disabled" data-checkout-button data-plan="starter" disabled aria-disabled="true" title="الدفع الإلكتروني قريبًا — تواصل معنا للاشتراك الآن">الدفع الإلكتروني قريبًا</button><a class="price-contact-link" href="#contact" data-ar="اطلب الاشتراك" data-en="Request subscription">اطلب الاشتراك</a></article>
+          <article class="price-card price-card-featured"><span class="price-badge" data-ar="الأكثر اختيارًا" data-en="Most chosen">الأكثر اختيارًا</span><h3 data-ar="الاحترافية" data-en="Professional">الاحترافية</h3><p class="price-for" data-ar="لشركة نامية بأكتر من فرع" data-en="For a growing company with several branches">لشركة نامية بأكتر من فرع</p><p class="price-value"><span data-plan-price="professional">—</span> <span class="price-period" data-plan-period></span></p><p class="price-limits" data-plan-limits hidden></p><p class="price-note" data-ar="السعر يُعلن قريبًا — تواصل معنا" data-en="Price announced soon — contact us">السعر يُعلن قريبًا — تواصل معنا</p><ul data-plan-features><li data-ar="كل مميزات الأساسية" data-en="Everything in Starter">كل مميزات الأساسية</li><li data-ar="رواتب وخصومات وسلف وبدلات" data-en="Payroll, deductions, advances & allowances">رواتب وخصومات وسلف وبدلات</li><li data-ar="فروع متعددة وصلاحيات دقيقة" data-en="Multiple branches & granular permissions">فروع متعددة وصلاحيات دقيقة</li><li data-ar="تقارير متقدمة PDF" data-en="Advanced PDF reports">تقارير متقدمة PDF</li></ul><button type="button" class="button button-primary checkout-button is-disabled" data-checkout-button data-plan="professional" disabled aria-disabled="true" title="الدفع الإلكتروني قريبًا — تواصل معنا للاشتراك الآن">الدفع الإلكتروني قريبًا</button><a class="price-contact-link" href="#contact" data-ar="اطلب الاشتراك" data-en="Request subscription">اطلب الاشتراك</a></article>
+          <article class="price-card"><h3 data-ar="المؤسسات" data-en="Business">المؤسسات</h3><p class="price-for" data-ar="لعمليات أكبر ومتطلبات خاصة" data-en="For larger operations with special needs">لعمليات أكبر ومتطلبات خاصة</p><p class="price-value"><span data-plan-price="business">—</span> <span class="price-period" data-plan-period></span></p><p class="price-limits" data-plan-limits hidden></p><p class="price-note" data-ar="السعر يُعلن قريبًا — تواصل معنا" data-en="Price announced soon — contact us">السعر يُعلن قريبًا — تواصل معنا</p><ul data-plan-features><li data-ar="كل مميزات الاحترافية" data-en="Everything in Professional">كل مميزات الاحترافية</li><li data-ar="حدود موظفين وفروع أعلى" data-en="Higher employee & branch limits">حدود موظفين وفروع أعلى</li><li data-ar="أولوية في الدعم" data-en="Priority support">أولوية في الدعم</li></ul><button type="button" class="button button-quiet checkout-button is-disabled" data-checkout-button data-plan="business" disabled aria-disabled="true" title="الدفع الإلكتروني قريبًا — تواصل معنا للاشتراك الآن">الدفع الإلكتروني قريبًا</button><a class="price-contact-link" href="#contact" data-ar="كلّمنا" data-en="Talk to us">كلّمنا</a></article>
+        </div>
+        <p class="feature-footnote" data-ar="عدد الموظفين والفروع المشمول في كل باقة وسعر الموظف أو الفرع الإضافي يظهر عند إعلان الأسعار قريبًا. راجع سياسة الدفع قبل الاشتراك." data-en="Included employee/branch counts and extra-seat pricing will appear when prices are announced soon. See the payment policy before subscribing.">عدد الموظفين والفروع المشمول في كل باقة وسعر الموظف أو الفرع الإضافي يظهر عند إعلان الأسعار قريبًا. راجع <a href="payment-policy.html">سياسة الدفع</a> قبل الاشتراك.</p>
+      </div>
+    </section>
 
-          <a href="terms.html" class="card">
-            <h3>📜 Terms of Service</h3>
-            <p>Terms governing use, plans, responsibilities, and rights.</p>
-            <span class="arrow">Read more →</span>
-          </a>
+    <section class="section trust-section">
+      <div class="container trust-grid">
+        <article><b data-ar="بيانات كل شركة لوحدها" data-en="Each company's data stays separate">بيانات كل شركة لوحدها</b><p data-ar="شركتك وفروعك وموظفينك في مساحة مستقلة، والصلاحيات بتتحدد لكل مستخدم حسب دوره." data-en="Your company, branches, and employees live in their own space, with permissions set per user and role.">شركتك وفروعك وموظفينك في مساحة مستقلة، والصلاحيات بتتحدد لكل مستخدم حسب دوره.</p></article>
+        <article><b data-ar="حضور موثّق مش مجرد زرار" data-en="Documented attendance, not just a button">حضور موثّق مش مجرد زرار</b><p data-ar="تسجيل الحضور مربوط بموقع الفرع وصورة الموظف ووقت التسجيل، عشان ترجع لأي يوم وتلاقي الدليل." data-en="Check-in is tied to the branch location, the employee photo, and the timestamp, so any day can be reviewed with evidence.">تسجيل الحضور مربوط بموقع الفرع وصورة الموظف ووقت التسجيل، عشان ترجع لأي يوم وتلاقي الدليل.</p></article>
+        <article><b data-ar="سياسات مكتوبة وواضحة" data-en="Written, clear policies">سياسات مكتوبة وواضحة</b><p data-ar="الخصوصية والشروط وسياسة الدفع منشورة على الموقع قبل ما تشترك، مش بعد ما تدفع." data-en="Privacy, terms, and payment policy are published on this site before you subscribe, not after you pay.">الخصوصية والشروط وسياسة الدفع منشورة على الموقع قبل ما تشترك، مش بعد ما تدفع.</p></article>
+      </div>
+    </section>
+<section class="section resources-section" id="resources"><div class="container resources-panel"><div><span class="section-kicker" data-ar="موارد مجانية" data-en="Free resources">موارد مجانية</span><h2 data-ar="قوالب عملية تساعدك<br><span>على تنظيم العمل.</span>" data-en="Practical templates to help<br><span>organize your work.</span>">قوالب عملية تساعدك<br><span>على تنظيم العمل.</span></h2><p data-ar="حمّل قوالب Excel ثنائية اللغة لتنظيم بيانات الموظفين والحضور والطلبات. هذه ملفات مستقلة ولا تتصل بالتطبيق أو تزامن البيانات تلقائيًا." data-en="Download bilingual Excel templates for employee records, attendance, and requests. These standalone files do not connect to or automatically sync with the app.">حمّل قوالب Excel ثنائية اللغة لتنظيم بيانات الموظفين والحضور والطلبات. هذه ملفات مستقلة ولا تتصل بالتطبيق أو تزامن البيانات تلقائيًا.</p></div><div class="resource-stack"><a class="resource-item" href="resources.html"><span class="resource-icon">XLS</span><span><b data-ar="سجل الموظفين" data-en="Employee register">سجل الموظفين</b><small data-ar="بيانات الموظفين والأقسام والفروع" data-en="Employee, department, and branch records">بيانات الموظفين والأقسام والفروع</small></span><span class="resource-arrow">↓</span></a><a class="resource-item" href="resources.html"><span class="resource-icon">XLS</span><span><b data-ar="سجل الحضور والانصراف" data-en="Attendance log">سجل الحضور والانصراف</b><small data-ar="حساب ساعات العمل وتسجيل الحالة" data-en="Work-hour calculation and status tracking">حساب ساعات العمل وتسجيل الحالة</small></span><span class="resource-arrow">↓</span></a><a class="resource-item" href="resources.html"><span class="resource-icon">XLS</span><span><b data-ar="طلبات الإجازات والاستئذان" data-en="Leave & permission requests">طلبات الإجازات والاستئذان</b><small data-ar="تسجيل الطلبات وحالات الموافقة" data-en="Record requests and approval statuses">تسجيل الطلبات وحالات الموافقة</small></span><span class="resource-arrow">↓</span></a><div class="resource-item"><span class="resource-icon">PDF</span><span><b data-ar="الوثائق الرسمية" data-en="Official documents">الوثائق الرسمية</b><small data-ar="اقرأ السياسات من قسم الوثائق أدناه" data-en="Read policies in the legal section below">اقرأ السياسات من قسم الوثائق أدناه</small></span><a class="resource-arrow" href="#legal" aria-label="View legal documents">↗</a></div></div></div></section>
 
-          <a href="payment-policy.html" class="card">
-            <h3>💳 Payment Policy</h3>
-            <p>Billing method, trial period, and automatic downgrade to Free.</p>
-            <span class="arrow">Read more →</span>
-          </a>
+    <section class="section legal-section" id="legal"><div class="container"><div class="section-heading legal-heading"><span class="section-kicker" data-ar="الشفافية والثقة" data-en="Transparency & trust">الشفافية والثقة</span><h2 data-ar="كل الوثائق المهمة،<br><span>في مكان واحد.</span>" data-en="Important documents,<br><span>all in one place.</span>">كل الوثائق المهمة،<br><span>في مكان واحد.</span></h2><p data-ar="اطّلع على السياسات التي توضح شروط الاستخدام والخصوصية والدفع." data-en="Review the policies that explain usage terms, privacy, and payments.">اطّلع على السياسات التي توضح شروط الاستخدام والخصوصية والدفع.</p></div><div class="legal-grid"><a class="legal-card" href="privacy.html"><span class="legal-symbol">⌑</span><span><b data-ar="سياسة الخصوصية" data-en="Privacy policy">سياسة الخصوصية</b><small data-ar="البيانات وكيفية التعامل معها" data-en="Data and how it is handled">البيانات وكيفية التعامل معها</small></span><i>↗</i></a><a class="legal-card" href="terms.html"><span class="legal-symbol">§</span><span><b data-ar="الشروط والأحكام" data-en="Terms & conditions">الشروط والأحكام</b><small data-ar="قواعد استخدام الخدمة" data-en="Rules for using the service">قواعد استخدام الخدمة</small></span><i>↗</i></a><a class="legal-card" href="payment-policy.html"><span class="legal-symbol">◇</span><span><b data-ar="سياسة الدفع" data-en="Payment policy">سياسة الدفع</b><small data-ar="الباقات والفوترة والمدفوعات" data-en="Plans, billing, and payments">الباقات والفوترة والمدفوعات</small></span><i>↗</i></a><a class="legal-card" href="disclaimer.html"><span class="legal-symbol">!</span><span><b data-ar="إخلاء المسؤولية" data-en="Disclaimer">إخلاء المسؤولية</b><small data-ar="نطاق الخدمة والمسؤوليات" data-en="Service scope and responsibilities">نطاق الخدمة والمسؤوليات</small></span><i>↗</i></a></div></div></section>
 
-          <a href="disclaimer.html" class="card">
-            <h3>⚠️ Disclaimer</h3>
-            <p>Scope of use, data accuracy, and client responsibilities.</p>
-            <span class="arrow">Read more →</span>
-          </a>
-
+    
+    <section class="section faq-section" id="faq">
+      <div class="container faq-grid">
+        <div><span class="section-kicker" data-ar="أسئلة بتتسأل كتير" data-en="Common questions">أسئلة بتتسأل كتير</span>
+        <h2 data-ar="قبل ما تشترك،<br><span>اعرف الصورة كاملة.</span>" data-en="Before you subscribe,<br><span>see the full picture.</span>">قبل ما تشترك،<br><span>اعرف الصورة كاملة.</span></h2>
+        <p data-ar="لو سؤالك مش هنا، راسلنا على البريد وهنجاوبك بنفسنا." data-en="If your question is not here, email us and we will answer personally.">لو سؤالك مش هنا، راسلنا على البريد وهنجاوبك بنفسنا.</p></div>
+        <div class="faq-list">
+          <details><summary data-ar="الموظف بيسجّل حضوره إزاي؟" data-en="How does an employee check in?">الموظف بيسجّل حضوره إزاي؟</summary><p data-ar="من موبايله وهو داخل نطاق موقع الفرع اللي حددته الإدارة، وبعد التحقق من الموقع بيتصور صورة للتأكيد. لو بره النطاق، التسجيل بيترفض." data-en="From their phone while inside the branch zone set by management; after the location check, a photo confirms identity. Outside the zone, check-in is rejected.">من موبايله وهو داخل نطاق موقع الفرع اللي حددته الإدارة، وبعد التحقق من الموقع بيتصور صورة للتأكيد. لو بره النطاق، التسجيل بيترفض.</p></details>
+          <details><summary data-ar="الدفع بيتم فين؟" data-en="Where do I pay?">الدفع بيتم فين؟</summary><p data-ar="الاشتراك والدفع من الموقع ده، والتطبيق لشغل الشركة اليومي ويعرض حالة الاشتراك. تفاصيل الفوترة في سياسة الدفع." data-en="Subscription and payment happen on this website; the app is for daily work and shows subscription status. Billing details are in the payment policy.">الاشتراك والدفع من الموقع ده، والتطبيق لشغل الشركة اليومي ويعرض حالة الاشتراك. تفاصيل الفوترة في <a href="payment-policy.html">سياسة الدفع</a>.</p></details>
+          <details><summary data-ar="عندي أكتر من فرع، ينفع؟" data-en="I have several branches. Does it work?">عندي أكتر من فرع، ينفع؟</summary><p data-ar="أيوه، كل فرع له موقعه ونطاقه وموظفينه، والموظف ممكن يرتبط بفرع واحد أو أكتر حسب صلاحياته وباقتك." data-en="Yes. Each branch has its own location, zone, and employees, and an employee can be linked to one or more branches depending on permissions and plan.">أيوه، كل فرع له موقعه ونطاقه وموظفينه، والموظف ممكن يرتبط بفرع واحد أو أكتر حسب صلاحياته وباقتك.</p></details>
+          <details><summary data-ar="الموظف هيشوف بيانات زمايله؟" data-en="Can an employee see colleagues' data?">الموظف هيشوف بيانات زمايله؟</summary><p data-ar="لا، الموظف بيشوف حضوره وطلباته وتقاريره هو بس. المدير بيشوف فريقه حسب الصلاحيات اللي حددتها له." data-en="No. An employee sees only their own attendance, requests, and reports. Managers see their team according to the permissions you grant.">لا، الموظف بيشوف حضوره وطلباته وتقاريره هو بس. المدير بيشوف فريقه حسب الصلاحيات اللي حددتها له.</p></details>
+          <details><summary data-ar="بيشتغل عربي وإنجليزي؟" data-en="Does it work in Arabic and English?">بيشتغل عربي وإنجليزي؟</summary><p data-ar="أيوه، التطبيق والموقع بالعربي والإنجليزي، وكل مستخدم يختار لغته." data-en="Yes, both the app and this website are available in Arabic and English, and each user picks their language.">أيوه، التطبيق والموقع بالعربي والإنجليزي، وكل مستخدم يختار لغته.</p></details>
         </div>
       </div>
+    </section>
 
-      <div class="contact-box">
-        <p>
-          <strong>للتواصل:</strong>
-          <a href="mailto:legal@myhrmanagerapp.com">legal@myhrmanagerapp.com</a>
-          &nbsp;•&nbsp;
-          <a href="mailto:privacy@myhrmanagerapp.com">privacy@myhrmanagerapp.com</a>
-          &nbsp;•&nbsp;
-          <a href="mailto:billing@myhrmanagerapp.com">billing@myhrmanagerapp.com</a>
-        </p>
-      </div>
-
-    </div>
+    <section class="cta-section"><div class="container cta-inner">
+      <h2 data-ar="جرّب تدير فريقك من موبايلك،<br><span>وخلّي الدفتر للي فات.</span>" data-en="Run your team from your phone,<br><span>and leave the notebook behind.</span>">جرّب تدير فريقك من موبايلك،<br><span>وخلّي الدفتر للي فات.</span></h2>
+      <div class="hero-actions"><a class="button button-primary" href="#pricing" data-ar="شوف الباقات" data-en="See plans">شوف الباقات</a><a class="button button-quiet" href="mailto:billing@myhrmanagerapp.com" data-ar="اسأل عن الاشتراك" data-en="Ask about subscribing">اسأل عن الاشتراك</a></div>
+    </div></section>
+<section class="contact-section" id="contact"><div class="container contact-inner"><div><span class="section-kicker" data-ar="هل لديك استفسار؟" data-en="Have a question?">هل لديك استفسار؟</span><h2 data-ar="يسعدنا التواصل معك." data-en="We’d be happy to hear from you.">يسعدنا التواصل معك.</h2><p data-ar="للاستفسارات العامة أو القانونية أو المتعلقة بالفوترة، يمكنك التواصل عبر البريد الإلكتروني." data-en="For general, legal, or billing questions, contact us by email.">للاستفسارات العامة أو القانونية أو المتعلقة بالفوترة، يمكنك التواصل عبر البريد الإلكتروني.</p></div><a class="button button-primary contact-button" href="mailto:legal@myhrmanagerapp.com" data-ar="راسلنا الآن ↗" data-en="Email us ↗">راسلنا الآن ↗</a></div></section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-links">
-        <a href="privacy.html">سياسة الخصوصية</a>
-        <a href="terms.html">الشروط والأحكام</a>
-        <a href="payment-policy.html">سياسة الدفع</a>
-        <a href="disclaimer.html">إخلاء المسؤولية</a>
-      </div>
-      <p>&copy; 2026 MyHRManager. جميع الحقوق محفوظة.</p>
-    </div>
-  </footer>
-
+  <footer class="site-footer"><div class="container footer-top"><a class="site-logo" href="#top"><span class="logo-mark">M</span><span>MyHR<span class="logo-light">Manager</span></span></a><p data-ar="إدارة الموارد البشرية، بصورة أوضح." data-en="Human resources management, made clearer.">إدارة الموارد البشرية، بصورة أوضح.</p><div class="footer-email"><a href="resources.html" data-ar="قوالب Excel المجانية" data-en="Free Excel templates">قوالب Excel المجانية</a><a href="mailto:legal@myhrmanagerapp.com">legal@myhrmanagerapp.com</a><a href="mailto:privacy@myhrmanagerapp.com">privacy@myhrmanagerapp.com</a><a href="mailto:billing@myhrmanagerapp.com">billing@myhrmanagerapp.com</a></div></div><div class="container footer-bottom"><span>© 2026 MyHRManager. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span></span><span data-ar="موقع تعريفي لتطبيق الهاتف المحمول" data-en="Official information site for the mobile app">موقع تعريفي لتطبيق الهاتف المحمول</span></div></footer>
+  <script>
+    (() => {
+      const button = document.getElementById('languageToggle');
+      const translate = (lang) => {
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        document.body.classList.toggle('english', lang === 'en');
+        document.querySelectorAll('[data-ar][data-en]').forEach((el) => { el.innerHTML = el.dataset[lang]; });
+        button.textContent = lang === 'ar' ? 'English' : 'العربية';
+        button.setAttribute('aria-label', lang === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
+        try { localStorage.setItem('myhr-language', lang); } catch (_) {}
+      };
+      button.addEventListener('click', () => translate(document.documentElement.lang === 'ar' ? 'en' : 'ar'));
+      let saved = 'ar'; try { saved = localStorage.getItem('myhr-language') || 'ar'; } catch (_) {}
+      translate(saved);
+      document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const target = document.querySelector(a.getAttribute('href')); if (target) { e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); } }));
+    })();
+  </script>
+  <script src="js/config.js" defer></script>
+  <script src="js/pricing.js" defer></script>
 </body>
 </html>
