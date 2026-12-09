@@ -30,7 +30,7 @@
   'use strict';
 
   var SELECT_COLUMNS = [
-    'code', 'name', 'price_monthly_egp', 'price_yearly_egp',
+    'code', 'name', 'price_monthly_egp', 'price_yearly_egp', 'price_monthly_usd', 'price_yearly_usd',
     'included_seats', 'included_branches', 'public_features', 'sort_order'
   ].join(',');
   var CODE_TO_CARD = { basic: 'starter', professional: 'professional', agents_5: 'business', free: 'free' };
@@ -122,6 +122,8 @@
         nameEn: '',
         priceMonthly: toPrice(row.price_monthly_egp),
         priceYearly: toPrice(row.price_yearly_egp),
+        priceMonthlyUsd: toPrice(row.price_monthly_usd),
+        priceYearlyUsd: toPrice(row.price_yearly_usd),
 currency: 'EGP',
         featuresAr: toStringArray(row.public_features),
         featuresEn: null,
@@ -182,6 +184,7 @@ currency: 'EGP',
     var checkoutBtns = Array.prototype.slice.call(doc.querySelectorAll('[data-checkout-button]'));
 
     var period = config.defaultBillingPeriod === 'yearly' ? 'yearly' : 'monthly';
+    var currency = 'EGP';
     var plans = null;        // normalized payload, null until loaded
     var loadFailed = false;  // true after any fallback path
 
@@ -194,6 +197,27 @@ currency: 'EGP',
         note.dataset.originalEn = note.dataset.en || note.dataset.ar;
       }
     });
+
+    // Currency toggle: EGP inside Egypt, USD outside Egypt.
+    var currencyBtns = [];
+    if (section && toggleBtns.length && toggleBtns[0].parentNode) {
+      ['EGP', 'USD'].forEach(function (code) {
+        var b = doc.createElement('button');
+        b.type = 'button';
+        b.textContent = code === 'EGP' ? 'جنيه مصري' : 'USD $';
+        b.setAttribute('data-currency', code);
+        b.addEventListener('click', function () { currency = code; renderAll(); });
+        toggleBtns[0].parentNode.appendChild(b);
+        currencyBtns.push(b);
+      });
+    }
+    function renderCurrencyToggle() {
+      currencyBtns.forEach(function (b) {
+        var active = b.getAttribute('data-currency') === currency;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+    }
 
     function renderStatus() {
       if (!statusEl) return;
@@ -234,12 +258,14 @@ currency: 'EGP',
         var plan = plans ? plans[key] : null;
         var card = el.closest ? el.closest('.price-card') : null;
         var amount = plan
-          ? (period === 'yearly' ? plan.priceYearly : plan.priceMonthly)
+          ? (currency === 'USD'
+              ? (period === 'yearly' ? plan.priceYearlyUsd : plan.priceMonthlyUsd)
+              : (period === 'yearly' ? plan.priceYearly : plan.priceMonthly))
           : null;
 
         el.textContent = amount === null
           ? '—'
-          : formatPrice(amount, plan.currency || config.currencyFallback, lang);
+          : formatPrice(amount, currency, lang);
 
         if (!card) return;
 
@@ -299,6 +325,7 @@ currency: 'EGP',
     }
 
     function renderAll() {
+      renderCurrencyToggle();
       renderToggle();
       renderPrices();
       renderCheckout();
