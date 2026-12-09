@@ -30,11 +30,10 @@
   'use strict';
 
   var SELECT_COLUMNS = [
-    'plan_key', 'name_ar', 'name_en',
-    'price_monthly', 'price_yearly', 'currency',
-    'features_ar', 'features_en',
-    'max_employees', 'max_branches', 'sort_order'
+    'code', 'name', 'price_monthly_egp', 'price_yearly_egp',
+    'included_seats', 'included_branches', 'public_features', 'sort_order'
   ].join(',');
+  var CODE_TO_CARD = { basic: 'starter', professional: 'professional', agents_5: 'business', free: 'free' };
 
   var COPY = {
     ar: {
@@ -114,20 +113,20 @@
     if (!Array.isArray(rows)) return plans;
     rows.forEach(function (row) {
       if (!row || typeof row !== 'object') return;
-      var key = typeof row.plan_key === 'string' ? row.plan_key.trim() : '';
+      var code = typeof row.code === 'string' ? row.code.trim() : '';
+      var key = CODE_TO_CARD[code] || code;
       if (!key) return;
       plans[key] = {
         planKey: key,
-        nameAr: typeof row.name_ar === 'string' ? row.name_ar.trim() : '',
-        nameEn: typeof row.name_en === 'string' ? row.name_en.trim() : '',
-        priceMonthly: toPrice(row.price_monthly),
-        priceYearly: toPrice(row.price_yearly),
-        currency: typeof row.currency === 'string' && row.currency.trim()
-          ? row.currency.trim().toUpperCase() : '',
-        featuresAr: toStringArray(row.features_ar),
-        featuresEn: toStringArray(row.features_en),
-        maxEmployees: toLimit(row.max_employees),
-        maxBranches: toLimit(row.max_branches)
+        nameAr: typeof row.name === 'string' ? row.name.trim() : '',
+        nameEn: '',
+        priceMonthly: toPrice(row.price_monthly_egp),
+        priceYearly: toPrice(row.price_yearly_egp),
+currency: 'EGP',
+        featuresAr: toStringArray(row.public_features),
+        featuresEn: null,
+        maxEmployees: toLimit(row.included_seats),
+        maxBranches: toLimit(row.included_branches)
       };
     });
     return plans;

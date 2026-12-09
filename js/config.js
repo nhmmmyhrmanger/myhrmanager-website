@@ -13,15 +13,15 @@
  * the restricted public_plans view.
  */
 window.MYHR_CONFIG = {
-  supabaseUrl: '',
-  supabasePublishableKey: '',
-  pricingView: 'public_plans',
+  supabaseUrl: 'https://fjuomirvicsgiixttnun.supabase.co',
+  supabasePublishableKey: 'sb_publishable_76j1Cx8ZMY1qcIfacb6xlA_uupKneYe',
+  pricingView: 'public_pricing',
 
   // Lead-magnet table (resources.html form POSTs here; anon INSERT-only RLS).
   leadsTable: 'website_leads',
   // Separate leads database (never the production app database).
-  leadsSupabaseUrl: 'https://fxwcivxehyphdjrvfoik.supabase.co',
-  leadsSupabasePublishableKey: 'sb_publishable_t1UUbRbEcLfGzHuH6h2Uvw_jpylfvGB',
+  leadsSupabaseUrl: 'https://fjuomirvicsgiixttnun.supabase.co',
+  leadsSupabasePublishableKey: 'sb_publishable_76j1Cx8ZMY1qcIfacb6xlA_uupKneYe',
   paymobLive: false,
   checkoutUrlTemplate: '',
   requestTimeoutMs: 6000,
