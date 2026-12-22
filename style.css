@@ -104,3 +104,22 @@
 .ah-nav{margin-top:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.09);border-radius:14px;display:flex;justify-content:space-around;padding:6px 2px}
 .ah-nav span{text-align:center;font-size:11px;color:#b9ab84}.ah-nav small{display:block;font-size:7.5px}
 .ah-nav .on{color:#e6c65c;font-weight:700}
+/* fix 2026-12-22 mobile nav, chips, currency */
+.nav-toggle{display:none;border:1px solid #52627b;background:transparent;color:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;font-size:18px}
+.currency-option{border:1px solid var(--line);background:var(--white);color:var(--muted);border-radius:100px;padding:8px 18px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.currency-option.is-active{background:var(--navy);border-color:var(--navy);color:#f1d397}
+@media(max-width:650px){
+.header-inner{flex-wrap:nowrap}
+.nav-toggle{display:grid;place-items:center;margin-inline-start:auto}
+.lang-toggle{margin-inline-start:0}
+.site-nav{display:none;position:absolute;top:100%;inset-inline:0;background:#101d36;flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 14px;overflow:visible;width:auto}
+.site-nav.is-open{display:flex}
+.site-nav a{padding:10px 2px;border-top:1px solid #ffffff18;font-size:14px}
+.site-header{position:sticky}
+.floating-chip{min-width:0;max-width:46vw}
+.chip-top{top:18px;inset-inline-end:0}
+.chip-bottom{bottom:14px;inset-inline-start:0}
+.showcase-caption{bottom:-6px;inset-inline-end:4px;z-index:5}
+.billing-toggle,.currency-toggle{flex-wrap:wrap;justify-content:center}
+.currency-option,.billing-option{padding:8px 16px}
+}

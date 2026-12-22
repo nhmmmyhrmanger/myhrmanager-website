@@ -47,7 +47,7 @@
       checkoutSoon: 'الدفع الإلكتروني قريبًا',
       checkoutSoonTitle: 'الدفع الإلكتروني قريبًا — تواصل معنا للاشتراك الآن',
       checkoutNow: 'اشترك الآن',
-      upToEmployees: function (n) { return 'حتى ' + n + ' موظف'; },
+      upToEmployees: function (n) { return 'حتى ' + n + (n === 1 ? ' موظف' : ' موظفين'); },
       upToBranches: function (n) { return 'حتى ' + n + ' فرع'; }
     },
     en: {
@@ -62,7 +62,7 @@
       checkoutSoonTitle: 'Online payment coming soon — contact us to subscribe now',
       checkoutNow: 'Subscribe now',
       upToEmployees: function (n) { return 'Up to ' + n + ' employees'; },
-      upToBranches: function (n) { return 'Up to ' + n + ' branches'; }
+      upToBranches: function (n) { return 'Up to ' + n + (n === 1 ? ' branch' : ' branches'); }
     }
   };
 
@@ -204,7 +204,7 @@ currency: 'EGP',
       ['EGP', 'USD'].forEach(function (code) {
         var b = doc.createElement('button');
         b.type = 'button';
-        b.textContent = code === 'EGP' ? 'جنيه مصري' : 'USD $';
+        b.textContent = code === 'EGP' ? (currentLang(doc) === 'ar' ? 'جنيه مصري' : 'EGP') : 'USD $'; b.className='currency-option';
         b.setAttribute('data-currency', code);
         b.addEventListener('click', function () { currency = code; renderAll(); });
         toggleBtns[0].parentNode.appendChild(b);
@@ -215,7 +215,7 @@ currency: 'EGP',
       currencyBtns.forEach(function (b) {
         var active = b.getAttribute('data-currency') === currency;
         b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', String(active));
+        b.setAttribute('aria-pressed', String(active)); if(b.getAttribute('data-currency')==='EGP') b.textContent = currentLang(doc)==='ar' ? 'جنيه مصري' : 'EGP';
       });
     }
 
