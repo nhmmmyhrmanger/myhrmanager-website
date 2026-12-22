@@ -123,3 +123,20 @@
 .billing-toggle,.currency-toggle{flex-wrap:wrap;justify-content:center}
 .currency-option,.billing-option{padding:8px 16px}
 }
+
+
+/* Warm app screenshots — 2026-12-22 */
+.phone-back{opacity:1}
+.phone .app-screenshot{background:#f6f5f0}
+@media (max-width:640px){
+  .hero-visual{height:390px;overflow:visible}
+  .phone-front{height:318px;width:155px;transform:rotate(-4deg) translate(34px,0)}
+  .phone-back{height:282px;width:137px;transform:rotate(7deg) translate(-78px,12px)}
+  .floating-chip{max-width:42vw;padding:8px 10px}
+  .chip-top{top:2px;inset-inline-start:2px}
+  .chip-bottom{bottom:2px;inset-inline-end:2px}
+  .showcase-phones{height:365px;overflow:visible}
+  .showcase-phone-one{transform:rotate(-6deg) translate(30px,0)}
+  .showcase-phone-two{transform:rotate(7deg) translate(-58px,14px)}
+  .showcase-caption{bottom:-2px;inset-inline-end:8px}
+}
